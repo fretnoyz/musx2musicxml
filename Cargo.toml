@@ -1,0 +1,19 @@
+[package]
+name = "musx2musicxml"
+version = "0.1.0"
+edition = "2021"
+description = "Convert Finale (.musx) files to MusicXML (.musicxml)"
+license = "MIT"
+
+[dependencies]
+zip = { version = "2", default-features = false, features = ["deflate"] }
+flate2 = "1"
+roxmltree = "0.20"
+
+[lib]
+name = "musx2musicxml"
+path = "src/lib.rs"
+
+[[bin]]
+name = "musx2musicxml"
+path = "src/main.rs"

@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<finale xmlns="http://www.makemusic.com/2012/finale" version="27.3">
+  <options>
+    <clefOptions>
+      <clefDef index="0">
+        <clefChar>38</clefChar>
+        <clefYDisp>-6</clefYDisp>
+      </clefDef>
+      <clefDef index="3">
+        <clefChar>63</clefChar>
+        <clefYDisp>-2</clefYDisp>
+      </clefDef>
+    </clefOptions>
+  </options>
+  <others>
+    <textBlock cmper="1">
+      <textID>1</textID>
+      <textTag>block</textTag>
+    </textBlock>
+    <textBlock cmper="2">
+      <textID>2</textID>
+      <textTag>block</textTag>
+    </textBlock>
+    <staffSpec cmper="1">
+      <fullName>1</fullName>
+      <instUuid>ab3fc62c-9de9-4018-adf7-58a9d4441a1a</instUuid>
+      <defaultClef>0</defaultClef>
+      <transposition>
+        <keysig>
+          <adjust>2</adjust>
+          <interval>1</interval>
+        </keysig>
+      </transposition>
+    </staffSpec>
+    <staffSpec cmper="2">
+      <fullName>2</fullName>
+      <instUuid>e9a8eb68-25a0-4c9b-81a1-6e0517ca15be</instUuid>
+      <defaultClef>3</defaultClef>
+    </staffSpec>
+    <measSpec cmper="1">
+      <width>600</width>
+      <keySig><key>2</key></keySig>
+      <beats>3</beats>
+      <divbeat>1024</divbeat>
+      <barline>normal</barline>
+      <leftBarline>default</leftBarline>
+      <forRepBar/>
+    </measSpec>
+    <measSpec cmper="2">
+      <width>600</width>
+      <keySig><key>255</key></keySig>
+      <beats>2</beats>
+      <divbeat>1536</divbeat>
+      <barline>normal</barline>
+      <leftBarline>default</leftBarline>
+      <bacRepBar/>
+    </measSpec>
+    <frameSpec cmper="1">
+      <startEntry>1</startEntry>
+      <endEntry>5</endEntry>
+    </frameSpec>
+    <frameSpec cmper="2">
+      <startEntry>6</startEntry>
+      <endEntry>7</endEntry>
+    </frameSpec>
+    <frameSpec cmper="3">
+      <startEntry>8</startEntry>
+      <endEntry>9</endEntry>
+    </frameSpec>
+    <frameSpec cmper="4">
+      <startEntry>10</startEntry>
+      <endEntry>10</endEntry>
+    </frameSpec>
+    <frameSpec cmper="5">
+      <startEntry>11</startEntry>
+      <endEntry>11</endEntry>
+    </frameSpec>
+  </others>
+  <details>
+    <gfhold cmper1="1" cmper2="1">
+      <clefID>0</clefID>
+      <frame1>1</frame1>
+    </gfhold>
+    <gfhold cmper1="1" cmper2="2">
+      <clefID>0</clefID>
+      <frame1>2</frame1>
+      <frame2>3</frame2>
+    </gfhold>
+    <gfhold cmper1="2" cmper2="1">
+      <clefID>3</clefID>
+      <frame1>4</frame1>
+    </gfhold>
+    <gfhold cmper1="2" cmper2="2">
+      <clefID>3</clefID>
+      <frame1>5</frame1>
+    </gfhold>
+    <tupletDef entnum="1">
+      <symbolicNum>3</symbolicNum>
+      <symbolicDur>512</symbolicDur>
+      <refNum>2</refNum>
+      <refDur>512</refDur>
+    </tupletDef>
+  </details>
+  <entries>
+    <entry entnum="1" prev="0" next="2">
+      <dura>512</dura>
+      <numNotes>1</numNotes>
+      <isValid/>
+      <isNote/>
+      <tupletStart/>
+      <note id="1"><harmLev>0</harmLev><harmAlt>0</harmAlt><isValid/></note>
+    </entry>
+    <entry entnum="2" prev="1" next="3">
+      <dura>512</dura>
+      <numNotes>1</numNotes>
+      <isValid/>
+      <isNote/>
+      <note id="1"><harmLev>1</harmLev><harmAlt>0</harmAlt><isValid/></note>
+    </entry>
+    <entry entnum="3" prev="2" next="4">
+      <dura>512</dura>
+      <numNotes>1</numNotes>
+      <isValid/>
+      <isNote/>
+      <note id="1"><harmLev>2</harmLev><harmAlt>0</harmAlt><isValid/></note>
+    </entry>
+    <entry entnum="4" prev="3" next="5">
+      <dura>1024</dura>
+      <numNotes>2</numNotes>
+      <isValid/>
+      <isNote/>
+      <note id="1"><harmLev>0</harmLev><harmAlt>0</harmAlt><isValid/></note>
+      <note id="2"><harmLev>2</harmLev><harmAlt>0</harmAlt><isValid/></note>
+    </entry>
+    <entry entnum="5" prev="4" next="6">
+      <dura>1024</dura>
+      <numNotes>0</numNotes>
+      <isValid/>
+    </entry>
+    <entry entnum="6" prev="5" next="7">
+      <dura>1536</dura>
+      <numNotes>1</numNotes>
+      <isValid/>
+      <isNote/>
+      <note id="1"><harmLev>4</harmLev><harmAlt>0</harmAlt><isValid/></note>
+    </entry>
+    <entry entnum="7" prev="6" next="8">
+      <dura>1536</dura>
+      <numNotes>1</numNotes>
+      <isValid/>
+      <isNote/>
+      <note id="1"><harmLev>3</harmLev><harmAlt>1</harmAlt><isValid/></note>
+    </entry>
+    <entry entnum="8" prev="7" next="9">
+      <dura>1536</dura>
+      <numNotes>1</numNotes>
+      <isValid/>
+      <isNote/>
+      <note id="1"><harmLev>0</harmLev><harmAlt>0</harmAlt><isValid/></note>
+    </entry>
+    <entry entnum="9" prev="8" next="10">
+      <dura>1536</dura>
+      <numNotes>1</numNotes>
+      <isValid/>
+      <isNote/>
+      <note id="1"><harmLev>-1</harmLev><harmAlt>0</harmAlt><isValid/></note>
+    </entry>
+    <entry entnum="10" prev="9" next="11">
+      <dura>3072</dura>
+      <numNotes>1</numNotes>
+      <isValid/>
+      <isNote/>
+      <note id="1"><harmLev>-7</harmLev><harmAlt>0</harmAlt><isValid/></note>
+    </entry>
+    <entry entnum="11" prev="10" next="0">
+      <dura>3072</dura>
+      <numNotes>1</numNotes>
+      <isValid/>
+      <isNote/>
+      <note id="1"><harmLev>-4</harmLev><harmAlt>0</harmAlt><isValid/></note>
+    </entry>
+  </entries>
+  <texts>
+    <blockText number="1">Trumpet in B</blockText>
+    <blockText number="2">Bass</blockText>
+  </texts>
+</finale>
